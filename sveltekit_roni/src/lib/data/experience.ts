@@ -42,7 +42,7 @@ export const caseStudies: CaseStudy[] = [
 		tags: ['Gemini API', 'Search Grounding', 'LLM Evals']
 	},
 	{
-		title: 'State of the API Report (7th Annual)',
+		title: '2025 State of the API Report (7th Annual)',
 		company: 'Postman',
 		time: '2025',
 		role: 'Lead Developer',

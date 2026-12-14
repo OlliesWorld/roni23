@@ -262,6 +262,30 @@
         </article>
       {/each}
     </div>
+
+    <div class="mt-12 pl-6">
+      <p class="mb-3 text-sm text-white/70">
+        More projects and experiments live in the playground:
+      </p>
+      <a
+        href="https://olliesworld.xyz"
+        target="_blank"
+        rel="noreferrer"
+        class="group inline-flex -rotate-2 items-center gap-3 border-2 border-dark-blue bg-regal-green px-5 py-3 font-mono text-dark-blue shadow-[5px_5px_0_#a855f7] transition duration-200 hover:translate-x-1 hover:translate-y-1 hover:rotate-1 hover:shadow-[2px_2px_0_#a855f7] focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-dark-blue"
+      >
+        <span
+          class="rounded-full bg-dark-blue px-2 py-1 text-[10px] font-bold uppercase tracking-widest text-regal-green"
+        >side quest</span>
+        <span class="text-lg font-bold">Explore the playground</span>
+        <span
+          aria-hidden="true"
+          class="text-xl transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+        >↗</span>
+      </a>
+      <p class="mt-3 text-sm text-white/70">
+        A growing collection of projects I’m working on.
+      </p>
+    </div>
   </section>
 
   <!-- Contact -->
